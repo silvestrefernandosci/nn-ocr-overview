@@ -1,0 +1,5 @@
+numpy==2.4.2
+kagglehub
+opencv-python
+matplotlib
+networkx==3.6.1
